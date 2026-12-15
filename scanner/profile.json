@@ -1,0 +1,38 @@
+{
+  "github_user": "Harry-jain",
+  "proof_repo": "Harry-jain/bounty-proofs",
+  "display_name": "Harsh Jain",
+  "location_note": "India",
+  "autonomy": "draft",
+  "max_active_claims": 2,
+  "max_hours_per_bounty": 8,
+  "min_amount_usd": 10,
+  "languages": [
+    "Python",
+    "TypeScript",
+    "C",
+    "Rust",
+    "Go",
+    "JavaScript",
+    "C++"
+  ],
+  "extra_labels": [],
+  "excluded_orgs": [
+    "UnsafeLabs",
+    "SecureBananaLabs",
+    "Ikalus1988",
+    "claude-builders-bounty",
+    "Scottcjn",
+    "WholeTroutMedia",
+    "zhangjiayang6835-cyber",
+    "aLexzzz430",
+    "ClankerNation",
+    "relayhop"
+  ],
+  "search_days": 120,
+  "payout_rails_available": [
+    "crypto_wallet",
+    "stripe_business"
+  ],
+  "ai_disclosure": true
+}
