@@ -61,6 +61,11 @@ def main() -> int:
             print(f"Already notified: {url}")
             continue
 
+        issue_data = gh_api("GET", f"/repos/{c['repo']}/issues/{c['number']}", token)
+        if issue_data.get("locked"):
+            print(f"Skipping locked issue: {url}")
+            continue
+
         amt = f"${c['amount_guess_usd']}" if c.get("amount_guess_usd") else "$?"
         title = f"[Bounty Found] {amt} {c['repo']}#{c['number']} (score~{c.get('auto_score_partial', 0)})"
         body = (
